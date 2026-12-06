@@ -161,8 +161,8 @@ min-height: 10vh;
   overflow-y:scroll;
 }
 .upvote-widget button {
-  background-color: rgb(67, 158, 76);
-  border:2px solid rgb(19, 85, 21);
+  background-color: rgb(99, 222, 111);
+  border-color: rgb(28, 139, 32);
   border-radius: 2px;
   font-size: .8em;
   padding:5 20px;
@@ -174,8 +174,8 @@ min-height: 10vh;
 }
 
 .upvote-widget[data-upvoted] button {
-  background-color: rgb(99, 222, 111);
-  border-color: rgb(28, 139, 32);
+  background-color: rgb(67, 158, 76);
+  border:2px solid rgb(19, 85, 21);
   cursor: default;
 }
 
