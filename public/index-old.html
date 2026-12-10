@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home</title>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.ico">
+    <link rel="stylesheet" href="styles/mainstyle.css?nocache=1796945384252">
+    <style></style>
+  </head>
+  <body>
+
+    <header>
+    <ul class="topnav" >
+    <li><a href="index">home</a></li>
+    <li><a href="about">about</a></li>
+    <li><a href="neighbors">neighbors</a></li>
+    <li class="dropdown" onclick="listToggle('blogs')"> 
+        <span class="dropclick">blogs</span>
+        <div id="blogs" class="dropdown-content">
+        <a href="blogs/index">> blog hub</a><br>
+        <a href="blogs/bookblog">> books</a><br>
+        <a href="blogs/otherblog">> shows/movies</a><br>
+        <a href="blogs/miniblog">> mini</a><br>
+        <a href="blogs/review-tables">> ratings</a>
+        </div>
+    </li>
+    <li class="dropdown" onclick="listToggle('art')">
+        <span class="dropclick">art</span>
+        <div id="art" class="dropdown-content">
+        <a href="my/gallery">> gallery</a><br>
+        <a href="my/oc-lore">> OC info</a><br>
+        <a href="my/commission-info">> commissions</a>
+        </div>
+    </li>
+    <li><a href="site-map">map</a></li>
+    <li><a href="https://loopifer.atabook.org/" target="_blank" rel="noopener noreferrer">guestbook📝</a></li>
+</ul>
+</header>
+
+    <div id="isTimeResponsive" class="flexbox">
+    <div style="background:rgba(0,0,0,0)">
+  <img src="img/Loop snow transparent.png" width="400px" alt="Is it Summer yet?(Loop in the Snow)" style="float: left;">
+    </div>
+    <div class="box1" style="flex-basis:40%;word-wrap:break-word;">
+      <h1 style="line-height:6px;">WELCOME...</h1>
+      <p> This website is made using <b>VSCode</b>! Site primarily tested on <b>Firefox</b> on pc and <b>Brave</b> on mobile. If there are any issues, PLEASE drop me a comment on my <a href="loopifer.atabook.org">guestbook</a>!</p>
+      <p>All art on here is by me unless stated otherwise!</p>
+      <p>If you want to read one person's bad opinions on books, movies, and everything else I can get my grubby hands on, this site is for you. (I also <small>occasionally</small> do art if that's more your thing)</p>
+      <p>Maybe check out my <a href="about">about me</a> or my <a href="blogs/bookblog">book blog</a>?</p>
+      <p>
+      <div class="upvote-widget" data-upvote-widget="main-counter">
+        <button type="button">
+        <span>0</span>♥</button>
+      </div><small>from <a href="petrapixel.neocities.org">petrapixel</a></small><br>
+
+      <!--Container: RSS Feed & Site Button & Neocities button-->
+      <div class="bar-holder">
+        <a href="https://neocities.org/site/loopifer"><img src="img/widgets/neocities_btn.png" alt="neocities link"></a>
+        <a href="rss.xml"><img src="img/widgets/RSS_button.png"></a>
+        
+        <a href="https://loopifer.neocities.org"><img class="big" src="img/loopifer_button.png" alt="site button"></a><textarea>&lt;a href="https://loopifer.neocities.org/" target="_blank">&lt;img src="https://files.catbox.moe/ig9ipm.png" alt="loopifer">&lt;/a></textarea></p><a onclick="copyText()"><img style="cursor: pointer;" src="img/widgets/clipboard_btn.png"></a>
+      </div>
+
+    </div>
+    <div style="flex-basis:25%;max-width:250px">
+      <div class="box1" style="height:300px;overflow:scroll;">
+        <h1>The Latest</h1>
+        <span class="smalltxt"><b>&#127918Game:</b></span>
+  <script class="steambox"
+  src="https://strawberrysnails.github.io/steam-widgets/js/steam-lastplayed.js?steamid=76561198868010786">
+  </script>
+  
+          <p class="smalltxt">
+            <b>&#128218Book:</b><br>Xenocide -- Orson Scott Card<br><b>&#127926Song:</b><br> "You Will Be Okay" -- Bryce Pinkham & Sam Haft</p>
+      </div>
+      <div class="box1" style="flex-basis:175px;height:150px;overflow:scroll;">
+        <h1>Status</h1>
+        <p>Daylight Savings Time has me feeling like my life is over</p>
+      </div>
+    </div>
+    <div class="box1" style="flex-basis:25%;">
+      <p><h1 style="line-height:20px">Under Construction<br><br>🔨🚧</h1></p>
+      <p>Streamlined Blog<br>More Gallery Art!(+ MC screenshots)<br>More Decoration<br>Custom Cursor<br>Webrings?<br>Character Lore page<br>Other site link page</p>
+    </div>
+    <div class="box1" style="flex-basis:40%;">
+      <h1>Fun Box...</h1>
+      <button class="pinkbutton" onclick="setNight()">Night Theme</button>
+      <button class="pinkbutton" onclick="setDawn()">Dawn Theme</button>
+      <button class="pinkbutton" onclick="setDay()">Day Theme</button>
+      <p style="font-size:15px;"><img src="https://i.ibb.co/d0shXhR9/black1.png"  style="cursor: grab" onmouseover="this.src='https://i.ibb.co/WvTqr18x/black2.gif';" onmouseout="this.src='https://i.ibb.co/d0shXhR9/black1.png';"><img src="https://i.ibb.co/93bVZdLj/torbie1.png" style="cursor: grab" onmouseover="this.src='https://i.ibb.co/tpTcp4Pt/torbie2.gif';" onmouseout="this.src='https://i.ibb.co/93bVZdLj/torbie1.png';"><br>(From <a href="https://blazermaze.neocities.org/pixels">Blaze's Cabin</a>) - mouse over!</p>
+      
+      <!--<p>This is my beautiful website. Are you enjoying this so far. Please tell me you're enjoying this so far. Please. I need you to tell me you like this. You like me? Right? Right? Of course you do. Loopifer!</p>
+      -->
+    </div>
+    <div class="box1" style="flex-basis:20%">
+      <h1 style="line-height:20px">(Links)🔗</h1>
+      <p style="font-family:cyberpunk,courier new;font-size:30px;">SOCIALS--<br><a href="https://www.tumblr.com/lostifer">TUMBLR</a><br><a href="https://artfight.net/~Loopislost">ARTFIGHT</a><br><a href="https://www.youtube.com/@loopislost">YOUTUBE</a></p>
+      <ul>
+      <li><a href="https://loopifer.atabook.org/" target="_blank" rel="noopener noreferrer" style="color:mediumvioletred">Guestbook 📝</a></li>
+      </ul>
+    </div>
+  <iframe class="box1" src="https://loopifer.atabook.org/" title="Guestbook" style="max-width:70%;margin:0 auto;height:300px;"></iframe>
+  <script src="https://petrapixel.neocities.org/assets/js/upvote-widget.js?nocache=1"></script>
+  <script>
+    function copyText() {
+      /* Copy text into clipboard */
+      navigator.clipboard.writeText(
+        '<a href="https://loopifer.neocities.org/" target="_blank"><img src="https://files.catbox.moe/ig9ipm.png" alt="loopifer"></a>'
+      );
+      // Need indicator to show user it has been copied
+    }
+  </script>
+    </div>
+
+    <footer>
+    <a href="https://petrapixel.neocities.org/about/blinkies" target="_blank">
+    <img src="img/widgets/queercode.png" alt="you're telling me a queer coded this" title="queer-coded"></a><br>
+    <!--<img src="https://ezrakruger.cc/adbank/a?lang=en&size=468x60" width="468" height="60" alt="banner"> -->
+    <iframe src="https://john.citrons.xyz/embed?ref=mondecitronne.com" style="margin-left:auto;display:block;margin-right:auto;margin-bottom:10px;margin-top:21px;max-width:500px;max-height:80px;width:100%;border:none;display:inline;"></iframe>
+</footer>
+    
+
+  <script src="scripts/weather.js?nocache=1796945384252"></script>
+  </body>
+</html>

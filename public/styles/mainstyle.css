@@ -18,8 +18,8 @@ body {
   background: linear-gradient(#ffc9a9, plum);
   min-height: 100vh;
   font-family: courier, sans-serif, monospace;
-  font-size: 20px;
-  max-width: 1500px;
+  font-size: 18px;
+  max-width: 1200px;
   margin: 0 auto;
   overflow-x: hidden;
 }
@@ -88,9 +88,9 @@ min-height: 10vh;
   color: orangered;
   border: 5px solid orangered;
   border-radius: 8px;
-  font-size: 20px;
+  font-size: 18px;
   padding: 15px;
-  margin: 10px 10px;
+  margin: 8px 8px;
   box-shadow: 0 10px 5px rgba(50,30,15,.5);
   justify-content: center;
 }
@@ -104,7 +104,7 @@ min-height: 10vh;
   border-radius: 1px;
   padding: 2px 2px;
   box-shadow: 0 2px 2px rgba(50,30,15,.5);
-  font-size: 18px;
+  font-size: 16px;
 }
 .steambox strong {
   color: rgb(40, 0, 1);
@@ -118,7 +118,7 @@ min-height: 10vh;
   padding: 5px;
   background-color: lightpink;
   text-decoration: dotted;
-  font-size:20px;
+  font-size:18px;
 }
 .box1, .box3, .box4 {
   flex: 100%;
@@ -133,7 +133,8 @@ min-height: 10vh;
   background-color: lightpink;
   border: 3px solid rgb(151, 27, 52);
   color: black;
-  font-size: 20px;
+  font-size: 18px;
+  font-family:Arial, Helvetica, sans-serif
 }
 .blog[open] {
   background: linear-gradient(rgb(255, 186, 197), rgb(220, 144, 188));

@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Home</title>
     <link rel="icon" type="image/svg+xml" href="img/favicon.ico">
-    <link rel="stylesheet" href="styles/mainstyle.css?nocache=1795386362339">
-    <style></style>
+    <link rel="stylesheet" href="styles/mainstyle.css?nocache=1796945384252">
+    <style>.gridbox { grid-template-columns: 2fr 1fr 1.5fr;justify-content:center;column-gap:2px;} .topbanner { grid-column-start: 2; grid-column-end: 3; grid-area: 1 / 2 / span 1 / span 2; } .block1 {grid-row-start:1;grid-row-end:2;grid-area: 1 / 1 / span 2 / span 1;}</style>
   </head>
   <body>
 
@@ -39,15 +39,23 @@
 </ul>
 </header>
 
-    <div id="isTimeResponsive" class="flexbox">
-    <div style="background:rgba(0,0,0,0)">
-  <img src="img/Loop snow transparent.png" width="400px" alt="Is it Summer yet?(Loop in the Snow)" style="float: left;">
-    </div>
-    <div class="box1" style="flex-basis:40%;word-wrap:break-word;">
+    <div id="isTimeResponsive" class="gridbox">
+    
+<!--Top Banner-->
+<div class="topbanner">
+  <div style="justify-content: center;">
+  <img src="img/background/HappyHolidaysBanner.gif" alt="Happy Holidays!" style="margin: 5px auto;width:99%;"></div>
+</div>
+
+<!--Column One-->
+<div class="block1">
+  <div><img src="img/Loop snow transparent.png" width="350px" alt="Is it Summer yet?(Loop in the Snow)" style="margin:auto;"></div>
+
+    <div class="box1">
       <h1 style="line-height:6px;">WELCOME...</h1>
       <p> This website is made using <b>VSCode</b>! Site primarily tested on <b>Firefox</b> on pc and <b>Brave</b> on mobile. If there are any issues, PLEASE drop me a comment on my <a href="loopifer.atabook.org">guestbook</a>!</p>
       <p>All art on here is by me unless stated otherwise!</p>
-      <p>If you want to read one person's bad opinions on books, movies, and everything else I can get my grubby hands on, this site is for you. (I also <small>occasionally</small>do art if that's more your thing)</p>
+      <p>If you want to read one person's bad opinions on books, movies, and everything else I can get my grubby hands on, this site is for you. (I also <small>occasionally</small> do art if that's more your thing)</p>
       <p>Maybe check out my <a href="about">about me</a> or my <a href="blogs/bookblog">book blog</a>?</p>
       <p>
       <div class="upvote-widget" data-upvote-widget="main-counter">
@@ -60,48 +68,50 @@
         <a href="https://neocities.org/site/loopifer"><img src="img/widgets/neocities_btn.png" alt="neocities link"></a>
         <a href="rss.xml"><img src="img/widgets/RSS_button.png"></a>
         
-        <a href="https://loopifer.neocities.org"><img class="big" src="img/loopifer_button.png" alt="site button"></a><textarea>&lt;a href="https://loopifer.neocities.org/" target="_blank">&lt;img src="https://files.catbox.moe/ig9ipm.png" alt="loopifer">&lt;/a></textarea></p><a onclick="copyText()"><img style="cursor: pointer;" src="img/widgets/clipboard_btn.png"></a>
+        <a href="https://loopifer.neocities.org"><img class="big" src="img/loopifer_button.png" alt="site button"></a></p><a onclick="copyText()"><img style="cursor: pointer;" src="img/widgets/clipboard_btn.png"></a>
       </div>
-
     </div>
-    <div style="flex-basis:25%;max-width:250px">
+    <div class="box1">
+      <h1 style="line-height:20px">(Links)🔗</h1>
+      <p style="font-family:cyberpunk,courier new;font-size:30px;">SOCIALS--<a href="https://www.tumblr.com/lostifer">TUMBLR</a>--<a href="https://artfight.net/~Loopislost">ARTFIGHT</a>--<a href="https://www.youtube.com/@loopislost">YOUTUBE</a></p>
+    </div>
+</div>
+<!--Column Two-->
+<div>
+    <div>
       <div class="box1" style="height:300px;overflow:scroll;">
         <h1>The Latest</h1>
         <span class="smalltxt"><b>&#127918Game:</b></span>
-  <script class="steambox"
-  src="https://strawberrysnails.github.io/steam-widgets/js/steam-lastplayed.js?steamid=76561198868010786">
-  </script>
-  
-          <p class="smalltxt">
-            <b>&#128218Book:</b><br>Xenocide -- Orson Scott Card<br><b>&#127926Song:</b><br> "You Will Be Okay" -- Bryce Pinkham & Sam Haft</p>
+        <script class="steambox"
+        src="https://strawberrysnails.github.io/steam-widgets/js/steam-lastplayed.js?steamid=76561198868010786">
+        </script>
+        <p class="smalltxt">
+        <b>&#128218Book:</b><br>The Awakening -- Kate Chopin<br><b>&#127926Song:</b><br> "" -- Bryce Pinkham & Sam Haft</p>
       </div>
-      <div class="box1" style="flex-basis:175px;height:150px;overflow:scroll;">
-        <h1>Status</h1>
-        <p>Daylight Savings Time has me feeling like my life is over</p>
+      <div class="box1">
+        <h1>Webrings</h1>
+        <p>Would you like to go somewhere?</p>
       </div>
     </div>
-    <div class="box1" style="flex-basis:25%;">
-      <p><h1 style="line-height:20px">Under Construction<br><br>🔨🚧</h1></p>
-      <p>Streamlined Blog<br>More Gallery Art!(+ MC screenshots)<br>More Decoration<br>Custom Cursor<br>Webrings?<br>Character Lore page<br>Other site link page</p>
+    <div class="box1">
+      <h1>Credits<br>🔨🚧</h1>
+      <p><b>Fonts:</b> Bring me a Helicopter!, Shizuoka Cyberpunk, and Vengeance at Sea (all by Chequered Ink)</p>
     </div>
-    <div class="box1" style="flex-basis:40%;">
+</div>
+<!--Column 3-->
+<div>
+    <div class="box1">
       <h1>Fun Box...</h1>
       <button class="pinkbutton" onclick="setNight()">Night Theme</button>
       <button class="pinkbutton" onclick="setDawn()">Dawn Theme</button>
       <button class="pinkbutton" onclick="setDay()">Day Theme</button>
       <p style="font-size:15px;"><img src="https://i.ibb.co/d0shXhR9/black1.png"  style="cursor: grab" onmouseover="this.src='https://i.ibb.co/WvTqr18x/black2.gif';" onmouseout="this.src='https://i.ibb.co/d0shXhR9/black1.png';"><img src="https://i.ibb.co/93bVZdLj/torbie1.png" style="cursor: grab" onmouseover="this.src='https://i.ibb.co/tpTcp4Pt/torbie2.gif';" onmouseout="this.src='https://i.ibb.co/93bVZdLj/torbie1.png';"><br>(From <a href="https://blazermaze.neocities.org/pixels">Blaze's Cabin</a>) - mouse over!</p>
       
-      <!--<p>This is my beautiful website. Are you enjoying this so far. Please tell me you're enjoying this so far. Please. I need you to tell me you like this. You like me? Right? Right? Of course you do. Loopifer!</p>
-      -->
     </div>
-    <div class="box1" style="flex-basis:20%">
-      <h1 style="line-height:20px">(Links)🔗</h1>
-      <p style="font-family:cyberpunk,courier new;font-size:30px;">SOCIALS--<br><a href="https://www.tumblr.com/lostifer">TUMBLR</a><br><a href="https://artfight.net/~Loopislost">ARTFIGHT</a><br><a href="https://www.youtube.com/@loopislost">YOUTUBE</a></p>
-      <ul>
-      <li><a href="https://loopifer.atabook.org/" target="_blank" rel="noopener noreferrer" style="color:mediumvioletred">Guestbook 📝</a></li>
-      </ul>
-    </div>
-  <iframe class="box1" src="https://loopifer.atabook.org/" title="Guestbook" style="max-width:70%;margin:0 auto;height:300px;"></iframe>
+    
+
+  <iframe class="box1" src="https://loopifer.atabook.org/" title="Guestbook" style="width:80%;height:300px;"></iframe>
+</div>
   <script src="https://petrapixel.neocities.org/assets/js/upvote-widget.js?nocache=1"></script>
   <script>
     function copyText() {
@@ -122,6 +132,6 @@
 </footer>
     
 
-  <script src="scripts/weather.js?nocache=1795386362339"></script>
+  <script src="scripts/weather.js?nocache=1796945384252"></script>
   </body>
 </html>
