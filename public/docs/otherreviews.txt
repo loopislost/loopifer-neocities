@@ -1,4 +1,17 @@
 __________________
+#!Date: Dec 11 2026
+#!Type: Film
+#!Title: Blade Runner 2049
+#!Author: Blank
+#!Rating: 5/10
+
+I had high hopes for this one, but it didn't quite meet them. It addresses a lot of issues I had with the first film; it feels much more conscious of some of the "problematic" aspects of the first movie and actively works to address them. The setpieces throughout the movie are stunning and look very well crafted (a clear visual upgrade from the first movie). I'm not sure if I'm as big a fan of the overly serious gray color pallete, but I guess it matches tonally. 
+
+My main issue is that I feel like the movie is trying to do too much. It almost makes me miss the comparative simplicity of the original Blade Runner. While the setpieces are cool, some of them feel like they don't have a real purpose being there (like the naked statue garden). Sometimes the extra parts enrich the world of Blade Runner in interesting ways, but frequently they feel like empty implications without actual well-thought-out reasoning behind them. The plot also feels weirdly convoluted while watching despite being pretty simple when you think about it afterward. The pacing in some parts is painfully slow. 
+
+I don't know. I'm glad that modern filmmaking in the 2020's has started to pivot more towards "hopecore" and bright colors. While darker, more serious narratives have their place it feels mentally exhausting to sit through.
+
+__________________
 #!Date: Nov 15 2026
 #!Type: Film
 #!Title: Blade Runner (1982)
