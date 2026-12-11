@@ -59,6 +59,10 @@ button:hover {
   filter: sepia(.1) brightness(1.1);
   
 }
+.center {
+  display: block;
+  margin:0 auto;
+}
 .heading {
 display: flex;
 background-color: orange;
