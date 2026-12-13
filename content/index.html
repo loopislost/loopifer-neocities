@@ -1,0 +1,116 @@
+---
+layout: template.njk
+title: Home
+nesting: ''
+idType: isTimeResponsive
+bodyType: gridbox
+customStyle: ".gridbox {
+  grid-template-columns: 1.7fr 1fr 1.3fr;justify-content:center;column-gap:2px;}
+  .topbanner {
+  grid-column-start: 2;
+  grid-column-end: 3;
+  grid-area: 1 / 2 / span 1 / span 2;
+}
+  .block1 {grid-row-start:1;grid-row-end:2;grid-area: 1 / 1 / span 2 / span 1;}"
+---
+
+<!--Top Banner-->
+<div class="topbanner">
+  <div>
+  <img src="{{ nesting }}img/background/HappyHolidaysBanner.gif" alt="Happy Holidays!" class="center" width="95%"></div>
+</div>
+
+<!--Column One-->
+<div class="block1">
+  <div><img src="{{ nesting }}img/Loop snow transparent.png" width="350px" alt="Is it Summer yet?(Loop in the Snow)" class="center"></div>
+
+    <div class="box1">
+      <h1 style="line-height:6px;">WELCOME...</h1>
+      <p> This website is made using <b>VSCode</b>! Site primarily tested on <b>Firefox</b> on pc and <b>Brave</b> on mobile. If there are any issues, PLEASE drop me a comment on my <a href="loopifer.atabook.org">guestbook</a>!</p>
+      <p>All art on here is by me unless stated otherwise!</p>
+      <p>If you want to read one person's bad opinions on books, movies, and everything else I can get my grubby hands on, this site is for you. (I also do art/writing if that's more your thing)</p>
+      <p>Maybe check out my <a href="{{ nesting }}about">about me</a> or my <a href="{{ nesting }}blogs/bookblog">book blog</a>?</p>
+      <p>
+      <div class="upvote-widget" data-upvote-widget="main-counter">
+        <button type="button">
+        <span>0</span>♥</button>
+      </div><small>from <a href="petrapixel.neocities.org">petrapixel</a></small><br><br>
+
+      <!--Container: RSS Feed & Site Button & Neocities button-->
+      <div class="bar-holder">
+        <a href="https://neocities.org/site/loopifer"><img src="img/widgets/neocities_btn.png" alt="neocities link"></a>
+        <a href="rss.xml"><img src="img/widgets/RSS_button.png"></a>
+        
+        <a href="https://loopifer.neocities.org"><img src="{{ nesting }}img/loopifer_button.png" alt="site button"></a></p><a onclick="copyText()" title="Click to copy embed"><img style="cursor:pointer;" src="img/widgets/clipboard_btn.png"></a>
+      </div>
+    </div>
+    <div class="box1">
+      <h1 style="line-height:20px">(Links)🔗</h1>
+      <p style="font-family:cyberpunk,courier new;font-size:30px;">SOCIALS--<a href="https://www.tumblr.com/lostifer">TUMBLR</a>--<a href="https://artfight.net/~Loopislost">ARTFIGHT</a>--<a href="https://www.youtube.com/@loopislost">YOUTUBE</a></p>
+    </div>
+</div>
+<!--Column Two-->
+<div>
+    <div>
+      <div class="box1" style="height:300px;overflow:scroll;">
+        <h1>The Latest</h1>
+        <span class="smalltxt"><b>&#127918Game:</b></span>
+        <script class="steambox"
+        src="https://strawberrysnails.github.io/steam-widgets/js/steam-lastplayed.js?steamid=76561198868010786">
+        </script>
+        <p class="smalltxt">
+        <b>&#128218Book:</b><br>Acceptance -- Jeff Vandermeer<br><b>&#127926Song:</b><br> "Ma Meilleure Ennemie" -- Stromae & Pomme</p>
+      </div>
+      <div class="box1">
+        <h1>Webrings</h1>
+        <p>Would you like to go somewhere?</p>
+        <div style="text-align:center;">
+          <a href="https://literring.neocities.org/?action=previous" target="_top" rel="noopener" style="text-decoration:none;color:#000;">←</a>
+          <a href="https://literring.neocities.org/" target="_top" rel="noopener" style="display:inline-block;">
+            <img src="https://literring.neocities.org/images/literring/lt-blue.png" alt="Literring button" width="120" style="height:auto;border:0;vertical-align:middle;">
+          </a>
+          <a href="https://literring.neocities.org/?action=next" target="_top" rel="noopener" style="text-decoration:none;color:#000;">→</a>
+        </div>
+      </div>
+    </div>
+    <div class="box1">
+      <h1>Credits 🔨🚧</h1>
+      <p><b>Fonts:</b> Bring me a Helicopter!, Shizuoka Cyberpunk, and Vengeance at Sea (all by Chequered Ink)</p>
+    </div>
+</div>
+<!--Column 3-->
+<div>
+    <div class="box1">
+      <h1>Fun Box...</h1>
+      <button class="pinkbutton" onclick="setNight()">Night Theme</button>
+      <button class="pinkbutton" onclick="setDawn()">Dawn Theme</button>
+      <button class="pinkbutton" onclick="setDay()">Day Theme</button>
+      <p style="font-size:15px;"><img src="https://i.ibb.co/d0shXhR9/black1.png"  style="cursor: grab" onmouseover="this.src='https://i.ibb.co/WvTqr18x/black2.gif';" onmouseout="this.src='https://i.ibb.co/d0shXhR9/black1.png';"><img src="https://i.ibb.co/93bVZdLj/torbie1.png" style="cursor: grab" onmouseover="this.src='https://i.ibb.co/tpTcp4Pt/torbie2.gif';" onmouseout="this.src='https://i.ibb.co/93bVZdLj/torbie1.png';"><br>(From <a href="https://blazermaze.neocities.org/pixels">Blaze's Cabin</a>) - mouse over!</p>
+      
+    </div>
+
+    <div class="box1"><iframe src="https://loopifer.atabook.org/" title="Guestbook" style="width:100%;height:300px;"></iframe></div>
+    <div style="width:95%;">
+      <h1>Buttons</h1>
+      <a href="https://petrapixel.neocities.org/about/blinkies" target="_blank">
+      <img src="{{ nesting }}img/widgets/queercode.png" alt="you're telling me a queer coded this"></a>
+      <img src="{{ nesting }}img/widgets/vscode-button.png" alt="vscode">
+      <img src="{{ nesting }}img/widgets/firefox.gif" alt="firefox">
+      <img src="{{ nesting }}img/widgets/made-by-a-human.png" alt="human made">
+      <img src="{{ nesting }}img/widgets/nonbinary.png" alt="nonbinary">
+      <img src="{{ nesting }}img/widgets/madeon_linux.gif" alt="made on linux">
+    </div>
+</div>
+
+<script src="https://petrapixel.neocities.org/assets/js/upvote-widget.js?nocache=1"></script>
+<script>
+  function copyText() {
+    /* Copy text into clipboard */
+    navigator.clipboard.writeText(
+      '<a href="https://loopifer.neocities.org/" target="_blank"><img src="https://files.catbox.moe/ig9ipm.png" alt="loopifer"></a>'
+    );
+    // Need indicator to show user it has been copied
+
+    alert("Copied website embed!");
+  }
+</script>

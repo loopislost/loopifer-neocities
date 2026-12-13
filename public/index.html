@@ -6,8 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Home</title>
     <link rel="icon" type="image/svg+xml" href="img/favicon.ico">
-    <link rel="stylesheet" href="styles/mainstyle.css?nocache=1797011471560">
-    <style>.gridbox { grid-template-columns: 1.75fr .9fr 1.5fr;justify-content:center;column-gap:2px;} .topbanner { grid-column-start: 2; grid-column-end: 3; grid-area: 1 / 2 / span 1 / span 2; } .block1 {grid-row-start:1;grid-row-end:2;grid-area: 1 / 1 / span 2 / span 1;}</style>
+    <link rel="stylesheet" href="styles/mainstyle.css?nocache=1797199921598">
+    <style>.gridbox { grid-template-columns: 1.7fr 1fr 1.3fr;justify-content:center;column-gap:2px;} .topbanner { grid-column-start: 2; grid-column-end: 3; grid-area: 1 / 2 / span 1 / span 2; } .block1 {grid-row-start:1;grid-row-end:2;grid-area: 1 / 1 / span 2 / span 1;}</style>
   </head>
   <body>
 
@@ -23,18 +23,17 @@
         <a href="blogs/bookblog">> books</a><br>
         <a href="blogs/otherblog">> shows/movies</a><br>
         <a href="blogs/miniblog">> mini</a><br>
-        <a href="blogs/review-tables">> ratings</a>
+        <a href="blogs/review-tables">> ratings<br>table</a>
         </div>
     </li>
     <li class="dropdown" onclick="listToggle('art')">
         <span class="dropclick">art</span>
         <div id="art" class="dropdown-content">
         <a href="my/gallery">> gallery</a><br>
-        <a href="my/oc-lore">> OC info</a><br>
-        <a href="my/commission-info">> commissions</a>
+        <a href="my/oc-lore">> OC page</a><br>
         </div>
     </li>
-    <li><a href="site-map">map</a></li>
+    <li><a href="resources/index">resources</a></li>
     <li><a href="https://loopifer.atabook.org/" target="_blank" rel="noopener noreferrer">guestbook📝</a></li>
 </ul>
 </header>
@@ -55,7 +54,7 @@
       <h1 style="line-height:6px;">WELCOME...</h1>
       <p> This website is made using <b>VSCode</b>! Site primarily tested on <b>Firefox</b> on pc and <b>Brave</b> on mobile. If there are any issues, PLEASE drop me a comment on my <a href="loopifer.atabook.org">guestbook</a>!</p>
       <p>All art on here is by me unless stated otherwise!</p>
-      <p>If you want to read one person's bad opinions on books, movies, and everything else I can get my grubby hands on, this site is for you. (I also <small>occasionally</small> do art if that's more your thing)</p>
+      <p>If you want to read one person's bad opinions on books, movies, and everything else I can get my grubby hands on, this site is for you. (I also do art/writing if that's more your thing)</p>
       <p>Maybe check out my <a href="about">about me</a> or my <a href="blogs/bookblog">book blog</a>?</p>
       <p>
       <div class="upvote-widget" data-upvote-widget="main-counter">
@@ -68,7 +67,7 @@
         <a href="https://neocities.org/site/loopifer"><img src="img/widgets/neocities_btn.png" alt="neocities link"></a>
         <a href="rss.xml"><img src="img/widgets/RSS_button.png"></a>
         
-        <a href="https://loopifer.neocities.org"><img class="big" src="img/loopifer_button.png" alt="site button"></a></p><a onclick="copyText()"><img style="cursor: pointer;" src="img/widgets/clipboard_btn.png"></a>
+        <a href="https://loopifer.neocities.org"><img src="img/loopifer_button.png" alt="site button"></a></p><a onclick="copyText()" title="Click to copy embed"><img style="cursor:pointer;" src="img/widgets/clipboard_btn.png"></a>
       </div>
     </div>
     <div class="box1">
@@ -86,7 +85,7 @@
         src="https://strawberrysnails.github.io/steam-widgets/js/steam-lastplayed.js?steamid=76561198868010786">
         </script>
         <p class="smalltxt">
-        <b>&#128218Book:</b><br>The Awakening -- Kate Chopin<br><b>&#127926Song:</b><br> "" -- Bryce Pinkham & Sam Haft</p>
+        <b>&#128218Book:</b><br>Acceptance -- Jeff Vandermeer<br><b>&#127926Song:</b><br> "Ma Meilleure Ennemie" -- Stromae & Pomme</p>
       </div>
       <div class="box1">
         <h1>Webrings</h1>
@@ -115,31 +114,41 @@
       <p style="font-size:15px;"><img src="https://i.ibb.co/d0shXhR9/black1.png"  style="cursor: grab" onmouseover="this.src='https://i.ibb.co/WvTqr18x/black2.gif';" onmouseout="this.src='https://i.ibb.co/d0shXhR9/black1.png';"><img src="https://i.ibb.co/93bVZdLj/torbie1.png" style="cursor: grab" onmouseover="this.src='https://i.ibb.co/tpTcp4Pt/torbie2.gif';" onmouseout="this.src='https://i.ibb.co/93bVZdLj/torbie1.png';"><br>(From <a href="https://blazermaze.neocities.org/pixels">Blaze's Cabin</a>) - mouse over!</p>
       
     </div>
-    
 
-  <iframe class="box1" src="https://loopifer.atabook.org/" title="Guestbook" style="width:80%;height:300px;"></iframe>
+    <div class="box1"><iframe src="https://loopifer.atabook.org/" title="Guestbook" style="width:100%;height:300px;"></iframe></div>
+    <div style="width:95%;">
+      <h1>Buttons</h1>
+      <a href="https://petrapixel.neocities.org/about/blinkies" target="_blank">
+      <img src="img/widgets/queercode.png" alt="you're telling me a queer coded this"></a>
+      <img src="img/widgets/vscode-button.png" alt="vscode">
+      <img src="img/widgets/firefox.gif" alt="firefox">
+      <img src="img/widgets/made-by-a-human.png" alt="human made">
+      <img src="img/widgets/nonbinary.png" alt="nonbinary">
+      <img src="img/widgets/madeon_linux.gif" alt="made on linux">
+    </div>
 </div>
-  <script src="https://petrapixel.neocities.org/assets/js/upvote-widget.js?nocache=1"></script>
-  <script>
-    function copyText() {
-      /* Copy text into clipboard */
-      navigator.clipboard.writeText(
-        '<a href="https://loopifer.neocities.org/" target="_blank"><img src="https://files.catbox.moe/ig9ipm.png" alt="loopifer"></a>'
-      );
-      // Need indicator to show user it has been copied
-    }
-  </script>
+
+<script src="https://petrapixel.neocities.org/assets/js/upvote-widget.js?nocache=1"></script>
+<script>
+  function copyText() {
+    /* Copy text into clipboard */
+    navigator.clipboard.writeText(
+      '<a href="https://loopifer.neocities.org/" target="_blank"><img src="https://files.catbox.moe/ig9ipm.png" alt="loopifer"></a>'
+    );
+    // Need indicator to show user it has been copied
+
+    alert("Copied website embed!");
+  }
+</script>
     </div>
 
     <footer><div class="bar-holder">
-    <a href="https://petrapixel.neocities.org/about/blinkies" target="_blank">
-    <img src="img/widgets/queercode.png" alt="you're telling me a queer coded this" title="queer-coded"></a>
-    <!--<img src="https://ezrakruger.cc/adbank/a?lang=en&size=468x60" width="468" height="60" alt="banner"> -->
+    <img src="https://ezrakruger.cc/adbank/a?lang=en&size=468x60" width="468" height="60" alt="banner">
     <iframe src="https://john.citrons.xyz/embed?ref=mondecitronne.com" style="margin-left:auto;display:block;margin-right:auto;margin-bottom:10px;margin-top:21px;max-width:500px;max-height:80px;width:100%;border:none;display:inline;"></iframe>
     </div>
 </footer>
     
 
-  <script src="scripts/weather.js?nocache=1797011471560"></script>
+  <script src="scripts/weather.js?nocache=1797199921598"></script>
   </body>
 </html>

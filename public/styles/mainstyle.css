@@ -56,9 +56,25 @@ td {
 }
 button:hover {
   /*transform: scale(0.9);*/
-  filter: sepia(.1) brightness(1.1);
-  
+  filter: sepia(.1) brightness(1.1); 
 }
+hr {
+  overflow: visible; /* For IE */
+  padding: 0;
+  border: none;
+  border-top: medium double #333;
+  color: #333;
+  text-align: center;
+}
+hr:after {
+  content: "§";
+  display: inline-block;
+  position: relative;
+  top: -0.7em;
+  font-size: 1.5em;
+  padding: 0 0.25em;
+}
+
 .center {
   display: block;
   margin:0 auto;
