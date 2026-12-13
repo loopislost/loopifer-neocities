@@ -311,4 +311,7 @@ ul.topnav li:hover {
   .box1 {
     max-width: 90%;
   }
+  .scrollbox {
+    max-height: 400px;
+  }
 }
