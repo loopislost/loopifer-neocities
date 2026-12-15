@@ -25,10 +25,22 @@ const quizData = [
         question: 'Which seven deadly sin describes you best?',
         options: ['Pride','Greed','Gluttony','Wrath','Lust','Sloth'],
         answerCodes: ['exotic','prey','pet','predator','exotic','pet']
-    },
-    {
+    },{
         question: 'Within your social circles, how do you view yourself?',
-        options: ["I'm the mom/dad friend","I'm the funny one",""]
+        options: ["I'm the mom/dad friend","I'm the funny one","I'm the group punching bag","I don't have a friend group","I'm the leader"],
+        answerCodes: ['farm','exotic','prey','exotic','predator']
+    },{
+        question: 'What environment is most interesting to you?',
+        options: ['The deep ocean','Outer Space','Urban Areas','Forests'],
+        answerCodes: ['']
+    },{
+        question: 'What is your ideal drink?',
+        options: ['Gasoline', 'Piss', 'Blood', 'Pepto Bismol', 'NyQuil/Dayquil'],
+        answerCodes: ['exotic', 'prey', 'predator', 'farm', 'pet']
+    },{
+        question: 'What is your ideal relationship?',
+        options: ['Monogomous', 'Polyamorous', 'One night stand', 'Haram', 'AI Girlfriend'],
+        answerCodes: ['pet', 'farm', 'prey', 'predator', 'exotic']
     }
 ]
 const numQuestions = quizData.length;
@@ -41,6 +53,14 @@ const userData = {
     predator:0,
     exotic:0,
     farm:0,
+}
+const animalTypes = {
+    prey: ['rabbit','deer','mouse','squirrel','shrimp'],
+    pet: ['cat','dog','guinea pig','bearded dragon','parrot'],
+    predator: ['pine marten','hawk','praying mantis','wolf','shark'],
+    exotic: ['flamingo','octopus','axolotl','secretary bird','chameleon'],
+    farm: ['goat','cow','llama','chicken','sheep']
+
 }
 
 function startScreen() {
