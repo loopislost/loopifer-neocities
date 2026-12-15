@@ -32,14 +32,14 @@ const quizData = [
     },{
         question: 'What environment is most interesting to you?',
         options: ['The deep ocean','Outer Space','Urban Areas','Forests'],
-        answerCodes: ['']
+        answerCodes: ['predator','exotic','pet','prey']
     },{
         question: 'What is your ideal drink?',
         options: ['Gasoline', 'Piss', 'Blood', 'Pepto Bismol', 'NyQuil/Dayquil'],
         answerCodes: ['exotic', 'prey', 'predator', 'farm', 'pet']
     },{
         question: 'What is your ideal relationship?',
-        options: ['Monogomous', 'Polyamorous', 'One night stand', 'Haram', 'AI Girlfriend'],
+        options: ['Monogomous', 'Polyamorous', 'One night stand', 'Harem', 'AI Girlfriend'],
         answerCodes: ['pet', 'farm', 'prey', 'predator', 'exotic']
     }
 ]
