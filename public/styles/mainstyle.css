@@ -206,6 +206,7 @@ min-height: 10vh;
 .bar-holder {
   align-items:center;
   display:flex;
+  max-width: 100%;
 }
 .bar-holder img {
   margin-right:.5em;
