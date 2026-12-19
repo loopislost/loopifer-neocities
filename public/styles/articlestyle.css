@@ -1,3 +1,7 @@
+body {
+    background-image: "../img/background/clouds 3.png";
+    max-width: 1100px;
+}
 blockquote, p {
     width: 100%;
 }
