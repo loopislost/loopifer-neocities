@@ -7,13 +7,39 @@
     <title>{{ title }}</title>
     <link rel="icon" type="image/svg+xml" href="{{ nesting }}img/favicon.ico">
     <link rel="stylesheet" href="{{ nesting }}styles/ocstyle.css{{ nocache }}">
-    <style>{{ customStyle }}</style>
+    <style> 
+        .gridbox {
+            grid-template-columns: 1.2fr .8fr 1fr;
+        }
+        .left-card {
+            grid-area: 1 / 1 / span 4 / span 1;
+            background-color: rgb(70, 57, 130);
+            padding:30px;
+            img {max-width: 200px;display:block;margin:0 auto;background-color: white;border-radius:40px;}
+        }
+        .nav-bar {
+            grid-area: 1 / 2 / span 1 / span 2;
+        }
+        .char-img {
+            grid-area: 2 / 2 / span 1 / span 1;
+        }
+        .desc-summary {
+            color: white;
+            padding: 10px;
+            grid-area: 2 / 3 / span 1 / span 1;
+        }
+        .desc-body {grid-area: 3 / 2 / span 1 / span 2;}
+        .char-gallery {grid-area: 4 / 2 / span 1 /span 2;}
+        
+        img {
+            max-width: 100%;
+        }
+    </style>
   </head>
   <body>
-
-    {% include 'header.njk' %}
-    
     <div class="gridbox">
+    <div class="nav-bar">{% include 'header.njk' %}</div>
+    {{ content | safe }}
     </div>
 
     {% include 'footer.njk' %}

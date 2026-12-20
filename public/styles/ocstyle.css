@@ -21,12 +21,13 @@ body {
   min-height: 100vh;
   font-family: courier, sans-serif, monospace;
   font-size: 18px;
-  max-width: 1200px;
   margin: 0 auto;
   overflow-x: hidden;
 }
-h3 {
+h1,h2,h3,h4 {
     text-align: center;
+}
+h3 {
     color: rgb(255, 214, 132);
     font-family: "vengeance", courier;
 }
@@ -43,35 +44,19 @@ a::before {
     overflow: hidden;
     visibility: hidden;
 }
-.flexbox {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: wrap;
-  background-color: rgb(142, 130, 197);
-  border-radius: 5px;
-  margin: 10px auto;
-}
 .gridbox {
   background:rgb(34, 28, 63);
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   border-radius: 5px;
-  column-gap: 10px;
   margin: 0 auto;
   max-width: 100%;
 }
-.gridbox div {
-    display:block;
-    margin: auto auto;
-}
-.gridbox p, h1,h4 {
-  margin:.5em;
-}
-img {
+img.desat {
     filter:sepia(.3);
     /*filter:saturate(.8);*/
 }
-img:hover { 
+img.desat:hover { 
     transform: scale(1.05);
     animation-name: saturateImage; 
     animation-duration: .75s;
@@ -89,13 +74,13 @@ img:hover {
 }
 /*Everything below is for the header*/
 ul.topnav {
-  padding:0px;
   display: flex;
-  border-radius: 5px;
+  border-radius: 0px;
   color: rgb(87, 29, 0);
   background: linear-gradient(rgb(239, 170, 73));
   flex-wrap: wrap;
   justify-content: space-evenly;
+  margin: 0;
 }
 ul.topnav li {
   opacity: 100%;
@@ -104,7 +89,7 @@ ul.topnav li {
   display: block;
   padding: 3px 15px;
   margin: 5px 5px;
-  border-radius: 5px;
+  border-radius: 0px;
   background-color: rgb(213, 111, 9);
 }
 ul.topnav li a {
@@ -173,11 +158,10 @@ ul.topnav li:hover {
     display:flex;
     flex-direction: column;
     margin:0 auto;
-    padding:5px;
   }
   .gridbox div {
     width:100%;
-    margin: 0 auto;
+    margin: 0;
     margin-bottom: 5px;
   }
   td {
