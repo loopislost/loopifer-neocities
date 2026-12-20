@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title }}</title>
+    <link rel="icon" type="image/svg+xml" href="{{ nesting }}img/favicon.ico">
+    <link rel="stylesheet" href="{{ nesting }}styles/ocstyle.css{{ nocache }}">
+    <style>{{ customStyle }}</style>
+  </head>
+  <body>
+
+    {% include 'header.njk' %}
+    
+    <div class="gridbox">
+    </div>
+
+    {% include 'footer.njk' %}
+    <script>function listToggle(navID) {
+  document.getElementById(navID).classList.toggle("show");
+}</script>
+  </body>
+</html>
