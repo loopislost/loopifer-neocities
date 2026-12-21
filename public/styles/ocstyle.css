@@ -1,20 +1,9 @@
-/* CSS is how you can add style to your website, such as colors, fonts, and positioning of your
-   HTML content. To learn how to do something, just try searching Google for questions like
-   "how to change link color." */
-@font-face {
-  font-family: "helicopter"; /* set name */
-  src: url("../fonts/Bring Me A Helicopter!.otf") format("opentype"); /* url of the font */
-}
 @font-face {
   font-family: "vengeance"; /* set name */
   src: url("../fonts/Vengeance at Sea.otf") format("opentype"); /* url of the font */
 }
-@font-face {
-  font-family: "cyberpunk"; /* set name */
-  src: url("../fonts/Shizuoka Cyberpunk.otf") format("opentype"); /* url of the font */
-}
 @keyframes saturateImage {
-    from {filter:sepia(.3);} to {filter:sepia(0);}
+  from {filter:sepia(.3);} to {filter:sepia(0);}
 }
 body {
   background: rgb(15, 10, 27);
@@ -25,7 +14,7 @@ body {
   overflow-x: hidden;
 }
 h1,h2,h3,h4 {
-    text-align: center;
+  text-align: center;
 }
 h3 {
     color: rgb(255, 214, 132);
@@ -36,13 +25,6 @@ a {
 }
 a:hover {
   color: rgb(61, 174, 249);
-}
-a::before {
-    display: block;
-    font-weight: bold;
-    height: 0;
-    overflow: hidden;
-    visibility: hidden;
 }
 .flexbox {
   display: flex;
@@ -59,27 +41,23 @@ a::before {
   max-width: 100%;
 }
 img.desat {
-    filter:sepia(.3);
-    /*filter:saturate(.8);*/
-    display:block;
-    max-width: 200px;
-    margin: 10px auto;
+  filter:sepia(.3);
+  /*filter:saturate(.8);*/
+  display:block;
+  max-width: 200px;
+  margin: 10px auto;
 }
 img.desat:hover { 
-    transform: scale(1.05);
-    animation-name: saturateImage; 
-    animation-duration: .75s;
-    filter:sepia(0);
-    filter:saturate(1);
+  transform: scale(1.05);
+  animation-name: saturateImage; 
+  animation-duration: .75s;
+  filter:sepia(0);
+  filter:saturate(1);
 }
 .bar-holder {
   align-items:center;
   display:flex;
   max-width: 100%;
-}
-.bar-holder img {
-  margin-right:.5em;
-  image-rendering: crisp-edges;
 }
 li {padding:3px;}
 ul {padding: 5px;}
@@ -156,6 +134,7 @@ ul.topnav li:hover {
 }
 .gridbox div {
   margin: 0 0;
+  max-width: 100%;
 }
 .left-card {
   grid-area: 1 / 1 / span 4 / span 1;
@@ -163,6 +142,7 @@ ul.topnav li:hover {
   background-color: black;
   color:white;
   padding:40px;
+  max-width: 90%;
   img {max-width: 200px;display:block;margin:0 auto;background-color: white;border-radius:40px;}
 }
 .nav-bar {
@@ -179,9 +159,12 @@ ul.topnav li:hover {
   padding: 30px;
   grid-area: 2 / 3 / span 1 / span 1;
 }
-.desc-body {grid-area: 3 / 2 / span 1 / span 2;
-background-color: rgb(70, 57, 130);
-padding:30px;}
+.desc-body {
+  padding: 10px;
+  grid-area: 3 / 2 / span 1 / span 2;
+  background-color: rgb(70, 57, 130);
+  padding:30px;
+}
 .char-gallery {
   grid-area: 4 / 2 / span 1 /span 2;
   max-height: 600px;
@@ -204,11 +187,10 @@ ul {max-width: 100%;}
   .gridbox {
     display:flex;
     flex-direction: column;
-    margin:0 auto;
+    margin:0;
   }
   .gridbox div {
-    width:95%;
-    margin: 0 auto;
+    margin: 0;
     margin-bottom: 5px;
   }
   td {
@@ -222,5 +204,8 @@ ul {max-width: 100%;}
   }
   .dropdown-content {
     max-width:fit-content;
+  }
+  .bar-holder {
+    max-width:500px;
   }
 }
