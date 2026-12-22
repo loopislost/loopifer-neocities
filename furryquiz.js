@@ -30,10 +30,6 @@ const quizData = [
         options: ["I'm the mom/dad friend","I'm the funny one","I'm the group punching bag","I don't have a friend group","I'm the leader"],
         answerCodes: ['farm','exotic','prey','exotic','predator']
     },{
-        question: 'What environment is most interesting to you?',
-        options: ['The deep ocean','Outer Space','Urban Areas','Forests'],
-        answerCodes: ['predator','exotic','pet','prey']
-    },{
         question: 'What is your ideal drink?',
         options: ['Gasoline', 'Piss', 'Blood', 'Pepto Bismol', 'NyQuil/Dayquil'],
         answerCodes: ['exotic', 'prey', 'predator', 'farm', 'pet']
@@ -43,10 +39,26 @@ const quizData = [
         answerCodes: ['pet', 'farm', 'prey', 'predator', 'exotic']
     }
 ]
+const animalTypeData = [
+    {
+        question: 'What environment is most interesting to you?',
+        options: ['The Ocean','Outer Space','Urban Areas','Forests'],
+        //answerCodes: ['prey 4;pet 2;predator 4;exotic 2;farm 4','prey 3;pet 4;predator 1;exotic 0;farm 2','prey 0;pet 1;predator 3;exotic 4;farm ','prey']
+    },
+]
+const animalTypes = {
+    options: ['The Ocean','Outer Space','Urban Areas','Forests'],
+    prey: ['shrimp','mouse','rabbit','deer'],
+    pet: ['turtle','cockatiel','dog','cat'],
+    predator: ['shark','hawk','wolf','pine marten'],
+    exotic: ['axolotl','secretary bird','chameleon','gecko'],
+    farm: ['crab','cow','seagull','goat']
+}
 const numQuestions = quizData.length;
+const numQuestionsp2 = animalTypeData.length;
 
 //Tracks user's responses
-const userData = {
+let userData = {
     //Insert possible results here, initialized to zero
     prey:0,
     pet:0,
@@ -54,14 +66,14 @@ const userData = {
     exotic:0,
     farm:0,
 }
-const animalTypes = {
+const animalTypesb = {
     prey: ['rabbit','deer','mouse','squirrel','shrimp'],
-    pet: ['cat','dog','guinea pig','bearded dragon','parrot'],
+    pet: ['cat','dog','turtle','bearded dragon','cockatiel'],
     predator: ['pine marten','hawk','praying mantis','wolf','shark'],
     exotic: ['flamingo','octopus','axolotl','secretary bird','chameleon'],
-    farm: ['goat','cow','llama','chicken','sheep']
-
+    farm: ['goat','cow','llama','chicken','crab']
 }
+
 
 function startScreen() {
     document.getElementById("question").innerHTML = "Quiz Time! Oh yeah!";
@@ -76,7 +88,7 @@ function showQuestions(questionNum) {
     len = quizData[questionNum]["options"].length;
     let optionHtml = '';
     for (let option = 0; option < len; option++) {
-        document.getElementById("debug").innerHTML = "debug>> " + option;
+        //document.getElementById("debug").innerHTML = "debug>> " + option;
         optionHtml += "<button onclick=answerSend(" + option + "," + questionNum + ")>" + quizData[questionNum]['options'][option] + "</button><br>";
     }
     //Insert HTML to options on page
@@ -85,17 +97,51 @@ function showQuestions(questionNum) {
 
 //Triggered on button click, sends result
 function answerSend(optionNum,questionNum) {
-    resultCode = quizData[questionNum]['answerCodes'][optionNum];
+    let resultCode = quizData[questionNum]['answerCodes'][optionNum];
     userData[resultCode] += 1;
-    document.getElementById("coding").innerHTML = userData[resultCode];
+    //document.getElementById("coding").innerHTML = userData[resultCode];
 
     if (questionNum+1 < numQuestions) {
         showQuestions(questionNum + 1);
     } else {
-        endQuiz();
+        phaseTwo();
+        //document.getElementById("debug").innerHTML = "phaseTwo"
     }
 }
+function getType() {
+    let max = 0;
+    let result = 'you should not see this';
+    Object.entries(userData).forEach(([key, value]) => {
+        //document.getElementById("debug").innerHTML = "are here";
+        console.log(key,value);
+        if (value > max) {
+            max = value;
+            result = key;
+        }
+    });
+    document.getElementById("debug").innerHTML = result;
 
+    return result;
+}
+function answerSendb(optionNum,questionNum) {
+    let type = getType();
+    let animal_final = animalTypes[type][optionNum];
+    endQuiz2(animal_final);
+}
+function phaseTwo() {//Show question
+    let questionNum = 0;
+    document.getElementById("question").innerHTML = animalTypeData[questionNum]["question"];
+
+    //Compile HTML for the options
+    len = animalTypeData[questionNum]["options"].length;
+    let optionHtml = '';
+    for (let option = 0; option < len; option++) {
+        //document.getElementById("debug").innerHTML = "debug>> " + option;
+        optionHtml += "<button onclick=answerSendb(" + option + "," + questionNum + ")>" + animalTypeData[questionNum]['options'][option] + "</button><br>";
+    }
+    //Insert HTML to options on page
+    document.getElementById("options").innerHTML = optionHtml;
+}
 function endQuiz() {
     document.getElementById("question").innerHTML = "You reached the end!";
     document.getElementById("options").innerHTML = "Congrats";
@@ -112,6 +158,13 @@ function endQuiz() {
     });
    document.getElementById("debug").innerHTML = "Your final result is " + result + " animal"; 
    document.getElementById("coding").innerHTML = "With a score of " + max;
+}
+function endQuiz2(result) {
+    document.getElementById("question").innerHTML = "You reached the end!";
+    document.getElementById("options").innerHTML = "Congratulations!";
+    document.getElementById("result").innerHTML = "You got " + result + '!<br>Thank you for taking the quiz.';
+    document.getElementById("coding").innerHTML = '';
+    document.getElementById("debug").innerHTML = '';
 }
 
 startScreen()
