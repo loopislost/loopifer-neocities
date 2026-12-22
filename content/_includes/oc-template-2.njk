@@ -8,7 +8,7 @@
     <link rel="icon" type="image/svg+xml" href="{{ nesting }}img/favicon.ico">
     <link rel="stylesheet" href="{{ nesting }}styles/ocstyle.css{{ nocache }}">
     <style> 
-        
+        {{ customStyle }}
     </style>
   </head>
   <body>
@@ -19,7 +19,6 @@
 
     {% include 'footer.njk' %}
     <script>function listToggle(navID) {
-  document.getElementById(navID).classList.toggle("show");
-}</script>
+  document.getElementById(navID).classList.toggle("show");}</script>
   </body>
 </html>
