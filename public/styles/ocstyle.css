@@ -3,7 +3,7 @@
   src: url("../fonts/Vengeance at Sea.otf") format("opentype"); /* url of the font */
 }
 @keyframes saturateImage {
-  from {filter:sepia(.3);} to {filter:sepia(0);}
+  from {filter:saturate(.6);} to {filter:saturate(1);}
 }
 body {
   background: rgb(15, 10, 27);
@@ -41,7 +41,7 @@ a:hover {
   max-width: 100%;
 }
 img.desat {
-  filter:sepia(.3);
+  filter:saturate(.6);
   /*filter:saturate(.8);*/
   display:block;
   max-width: 200px;
@@ -50,7 +50,7 @@ img.desat {
 img.desat:hover { 
   transform: scale(1.05);
   animation-name: saturateImage; 
-  animation-duration: .75s;
+  animation-duration: .5s;
   filter:sepia(0);
   filter:saturate(1);
 }
